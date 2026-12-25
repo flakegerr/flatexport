@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FlatExport for QuickBooks Online</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark">FE</span>
+        <span>FlatExport</span>
+        <span class="dba-pill">DBA: FLATEXPORT</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-narrow prose">
+    <h1>Privacy Policy</h1>
+    <p class="updated">FlatExport for QuickBooks Online (DBA: FLATEXPORT) &bull; Last updated: December 25, 2026</p>
+
+    <div class="callout">
+      <strong>Plain-English Summary:</strong> All QuickBooks Online report parsing and Excel/CSV generation happen
+      <strong>100% locally inside your web browser</strong>. Your financial data, report numbers, customer/vendor lists,
+      QuickBooks login credentials, and exported <code>.xlsx</code> / <code>.csv</code> files never leave your computer.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect, read, transmit, store, or sell any QuickBooks Online financial data, report contents, account names, or transaction records.</li>
+      <li>We do <strong>not</strong> collect or access your QuickBooks Online username, password, cookies, or Intuit OAuth tokens.</li>
+      <li>We do <strong>not</strong> operate external analytics trackers, ad networks, or data-harvesting servers.</li>
+    </ul>
+
+    <h2>2. Local Browser Storage</h2>
+    <p>
+      FlatExport uses Chrome's built-in <code>chrome.storage.local</code> API strictly on your device to save:
+    </p>
+    <ul>
+      <li>Your export formatting preferences (such as <em>Flatten Hierarchy First</em>, <em>Add Unpivoted Tab</em>, <em>Auto-Expand Collapsed Rows</em>, and <em>Hide Zero-Balance Rows</em>).</li>
+      <li>Your monthly free-tier export counter (up to 5 free exports per calendar month).</li>
+    </ul>
+
+    <h2>3. Optional Pro Subscriptions (ExtensionPay &amp; Stripe)</h2>
+    <p>
+      If you choose to upgrade to a paid Pro plan ($8.99/month, $21.99/quarter, or $49.00/year), checkout, payment processing,
+      and subscription verification are handled securely by
+      <a href="https://extensionpay.com/" target="_blank" rel="noopener">ExtensionPay</a> and
+      <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a>.
+    </p>
+    <ul>
+      <li>FLATEXPORT never sees, processes, or stores your credit card number or bank details.</li>
+      <li>ExtensionPay and Stripe process only the billing email and payment details you enter during checkout in order to verify whether your Pro subscription is active and to provide 1-click self-serve subscription management.</li>
+    </ul>
+
+    <h2>4. Chrome Extension Permissions Explained</h2>
+    <ul>
+      <li><code>storage</code>: Stores your local export preferences and monthly free export count in your browser.</li>
+      <li><code>https://*.qbo.intuit.com/*</code>: Displays the FlatExport toolbar on QuickBooks Online report screens and reads the rendered report table locally in your browser tab when you click Export or Copy.</li>
+      <li><code>https://extensionpay.com/*</code>: Allows ExtensionPay to activate or restore your Pro subscription status after checkout.</li>
+    </ul>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because exported <code>.xlsx</code> and <code>.csv</code> files are saved directly to your computer's local Downloads folder,
+      you retain 100% control over them. Uninstalling the Chrome extension immediately removes all local extension storage from your browser.
+    </p>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, contact us at
+      <a href="mailto:support@yourdomain.com" data-support-email>support@yourdomain.com</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div>
+          <strong>FlatExport for QuickBooks Online</strong> (DBA: <strong>FLATEXPORT</strong>)<br />
+          Support: <a href="mailto:support@yourdomain.com" data-support-email>support@yourdomain.com</a>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+      <p class="disclaimer">
+        Disclaimer: FlatExport (DBA FLATEXPORT) is an independent third-party browser extension and is not affiliated with,
+        endorsed by, or sponsored by Intuit Inc. QuickBooks and QuickBooks Online are registered trademarks of Intuit Inc.
+      </p>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+</body>
+</html>
